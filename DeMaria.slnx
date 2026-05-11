@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DeMaria.Aplicacao/DeMaria.Aplicacao.csproj" Id="35be61b3-0e44-44fd-96c8-ab5553d27be6" />
+  <Project Path="DeMaria.Dominio/DeMaria.Dominio.csproj" Id="8b9ca603-1ed1-4224-8858-00ac5813496b" />
+  <Project Path="DeMaria.Infraestrutura/DeMaria.Infraestrutura.csproj" Id="972fd207-f03f-488a-bda5-4195c32a9549" />
+  <Project Path="DeMaria.UI/DeMaria.UI.csproj" Id="a388bfb6-9e55-427b-ac72-2b6ad125565b" />
+</Solution>
